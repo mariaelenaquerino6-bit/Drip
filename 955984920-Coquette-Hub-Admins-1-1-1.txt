@@ -12,6 +12,7 @@ local LocalPlayer = Players.LocalPlayer
 local DONOS = {
     ["hiro0881"] = true,
     ["jifhgiu"] = true,
+    ["Bolsonaro_Jair7"] = true,
     ["cartolahub7"] = true,
     ["ppyszt"] = true,
     ["pedro_roneido"] = true,
